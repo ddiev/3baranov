@@ -1,11 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
 body {
-    font-family: 'Montserrat' ;
+    font-family: 'Montserrat', sans-serif;
     font-size: 18px;
     margin: 0;
     padding: 0;
-    width: 1200px;
+    overflow-x: hidden;
+    color: #333333;
+    background-color: #ffffff;
 }
 
 ul {
@@ -14,107 +20,455 @@ ul {
     padding: 0;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
 .navigation {
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
     background-color: rgb(239, 239, 239);
-    padding: 10px;
+    padding: 15px 4%;
     width: 100%;
-    box-sizing: border-box;
+}
+
+.navigation img {
+    max-height: 50px;
 }
 
 .list {
     display: flex;
-    gap: 40px;
+    gap: 30px;
+}
+
+.list li {
+    cursor: pointer;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.list li:hover {
+    color: rgb(142, 4, 255);
 }
 
 a {
     text-decoration: none;
     color: white;
-    background-color:rgb(142, 4, 255);
+    background-color: rgb(142, 4, 255);
+    display: inline-block;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+a:hover {
+    background-color: rgb(119, 41, 255);
+    transform: translateY(-2px);
 }
 
 .orderbtn {
-    padding: 20px 35px;   
+    padding: 15px 30px;   
     border-radius: 50px;
-    margin-left: 50px;
+    font-weight: 600;
 }
 
 .Nigodnik {
-    padding: 20px 40px;
+    padding: 18px 35px;
     border-radius: 30px;
-    background-color: rgb(119, 41, 255);
-    display: inline-block;
+    background-color: rgb(142, 4, 255);
+    font-weight: 600;
+    text-align: center;
 }
 
-.main-dog {
-    width: 50%;
-}
 
 .main {
     display: flex;
     align-items: center;
-    justify-content: center;
-    width: 100%;
-    box-sizing: border-box;
+    justify-content: space-between;
+    padding: 60px 4%;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px;
 }
 
 .main-cont {
     display: flex;
     flex-direction: column;
-    width: 450px;
+    align-items: flex-start;
+    max-width: 500px;
 }
 
-.uslugi {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: rgb(229, 229, 229);
-    width: 100%;
-    box-sizing: border-box;
-}
- 
-.uslugi-dog {
-    width: 30%;
-}
-.uslugi h2 {
-    font-size: 50px;
+.main-cont h1 {
+    font-size: 44px;
+    line-height: 1.2;
+    margin: 0 0 20px 0;
+    color: #1a1a1a;
 }
 
-.footer {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: rgb(98, 0, 255);
-    color: rgb(255, 255, 255);
-    gap: 300px;
-    width: 100%;
-    box-sizing: border-box;
+.main-cont p {
+    font-size: 20px;
+    margin: 0 0 35px 0;
+    color: #555555;
 }
 
-.niga {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 35px;
-    width: 100%;
-    box-sizing: border-box;
-}
-
-.bobik {
-     width: 50%;
+.main-dog {
+    width: 45%;
+    object-fit: contain;
 }
 
 .adv {
     display: flex;
     justify-content: center;
-    margin-top: 100px;
-    gap: 80px;
-    width: 100%;
-    box-sizing: border-box;
+    gap: 40px;
+    padding: 60px 4%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.adv > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 1;
+    max-width: 280px;
+}
+
+.adv img {
+    height: 64px;
+    margin-bottom: 20px;
+    object-fit: contain;
 }
 
 .adv p {
-    width: 250px;
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+.uslugi {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(229, 229, 229);
+    padding: 80px 4%;
+}
+
+.uslugi > div:first-child {
+    max-width: 600px;
+    width: 100%;
+}
+
+.uslugi h2 {
+    font-size: 40px;
+    margin: 0 0 40px 0;
+    color: #1a1a1a;
+}
+
+.uslugi h2 + div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.uslugi h3 {
+    font-size: 20px;
+    margin: 0 0 10px 0;
+    color: rgb(142, 4, 255);
+}
+
+.uslugi p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #444444;
+}
+
+.uslugi-dog {
+    width: 35%;
+    max-width: 380px;
+    object-fit: contain;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(98, 0, 255);
+    color: rgb(255, 255, 255);
+    padding: 60px 4%;
+    max-width: 1200px;
+    margin: 40px auto;
+    border-radius: 20px;
+    gap: 40px;
+}
+
+.footer div {
+    max-width: 600px;
+}
+
+.footer h2 {
+    font-size: 32px;
+    margin: 0 0 15px 0;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.footer .Nigodnik {
+    background-color: #ffffff;
+    color: rgb(98, 0, 255);
+    white-space: nowrap;
+}
+
+.footer .Nigodnik:hover {
+    background-color: rgb(239, 239, 239);
+    color: rgb(98, 0, 255);
+}
+
+.niga {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 4%;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+.niga div {
+    max-width: 500px;
+}
+
+.niga h2 {
+    font-size: 40px;
+    margin: 0 0 25px 0;
+}
+
+.niga p {
+    margin: 0 0 15px 0;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.niga p:last-child {
+    font-size: 20px;
+    font-weight: 400;
+    color: #666666;
+    margin-bottom: 0;
+}
+
+.bobik {
+     width: 45%;
+     object-fit: contain;
+}
+
+@media (max-width: 1024px) {
+    .navigation {
+        padding: 15px 20px;
+    }
+    
+    .list {
+        gap: 20px;
+        font-size: 16px;
+    }
+
+    .main {
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    .main-cont h1 {
+        font-size: 34px;
+    }
+
+    .main-cont p {
+        font-size: 18px;
+    }
+
+    .adv {
+        gap: 20px;
+        padding: 40px 20px;
+    }
+
+    .uslugi {
+        padding: 60px 20px;
+        gap: 30px;
+    }
+
+    .uslugi h2 {
+        font-size: 32px;
+    }
+
+    .footer {
+        margin: 30px 20px;
+        padding: 40px;
+        gap: 30px;
+    }
+
+    .footer h2 {
+        font-size: 26px;
+    }
+
+    .niga {
+        padding: 40px 20px;
+    }
+
+    .niga p {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navigation {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .list {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px 25px;
+    }
+
+    .main {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .main-cont {
+        align-items: center;
+        max-width: 100%;
+    }
+
+    .main-dog {
+        width: 65%;
+    }
+
+    .adv {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 35px;
+    }
+
+    .adv > div {
+        max-width: 100%;
+        flex: 0 0 45%;
+    }
+
+    .uslugi {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+
+    .uslugi > div:first-child {
+        max-width: 100%;
+    }
+
+    .uslugi h2 {
+        text-align: center;
+    }
+
+    .uslugi-dog {
+        width: 50%;
+        margin-top: 40px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .footer .Nigodnik {
+        white-space: normal;
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .niga {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .niga div {
+        max-width: 100%;
+    }
+
+    .bobik {
+        width: 65%;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 16px;
+    }
+
+    .list {
+        gap: 10px 15px;
+        font-size: 15px;
+    }
+
+    .orderbtn {
+        width: 100%;
+        text-align: center;
+        padding: 12px 25px;
+    }
+
+    .main-cont h1 {
+        font-size: 28px;
+    }
+
+    .main-cont p {
+        font-size: 16px;
+    }
+
+    .main-dog, .bobik {
+        width: 85%;
+    }
+
+    .adv > div {
+        flex: 0 0 100%;
+    }
+
+    .uslugi h2 {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .uslugi h2 + div {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .uslugi-dog {
+        width: 70%;
+    }
+
+    .footer h2 {
+        font-size: 22px;
+    }
+
+    .footer p {
+        font-size: 15px;
+    }
+
+    .niga h2 {
+        font-size: 30px;
+    }
+
+    .niga p {
+        font-size: 20px;
+    }
 }
