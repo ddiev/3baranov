@@ -5,7 +5,7 @@ body {
     font-size: 18px;
     margin: 0;
     padding: 0;
-    width: 100%;
+    width: 1200px;
 }
 
 ul {
@@ -20,7 +20,8 @@ ul {
     align-items: center;
     background-color: rgb(239, 239, 239);
     padding: 10px;
-    min-width: 1200px;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .list {
@@ -55,7 +56,8 @@ a {
     display: flex;
     align-items: center;
     justify-content: center;
-    min-width: 1200px;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .main-cont {
@@ -69,7 +71,8 @@ a {
     justify-content: center;
     align-items: center;
     background-color: rgb(229, 229, 229);
-    min-width: 1200px;
+    width: 100%;
+    box-sizing: border-box;
 }
  
 .uslugi-dog {
@@ -86,7 +89,8 @@ a {
     background-color: rgb(98, 0, 255);
     color: rgb(255, 255, 255);
     gap: 300px;
-    min-width: 1200px;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .niga {
@@ -94,7 +98,8 @@ a {
     justify-content: center;
     align-items: center;
     font-size: 35px;
-    min-width: 1200px;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .bobik {
@@ -106,7 +111,8 @@ a {
     justify-content: center;
     margin-top: 100px;
     gap: 80px;
-    min-width: 1200px;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .adv p {
